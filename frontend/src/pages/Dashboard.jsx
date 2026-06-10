@@ -107,9 +107,11 @@ export function Dashboard() {
         <CourtSchedule
           courts={courts}
           slots={slots}
+          selectedDate={selectedDate}
           selectedSlotId={selectedSlot?.id}
           onSelectSlot={setSelectedSlot}
           onToggleBlock={handleToggleBlock}
+          onDateChange={setSelectedDate}
         />
         <div className="side-stack">
           <BookingForm

@@ -377,6 +377,75 @@ select {
   background: #f8faf8;
 }
 
+.schedule-empty {
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.schedule-empty .empty-icon {
+  display: grid;
+  place-items: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  color: #8a9c94;
+  background: #eef3f0;
+}
+
+.schedule-empty .empty-title {
+  margin: 4px 0 0;
+  font-size: 20px;
+  color: #2a3a34;
+}
+
+.schedule-empty .empty-desc {
+  margin: 0;
+  color: #6b7c75;
+  font-size: 14px;
+}
+
+.empty-date-nav {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.date-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid #d8e1dc;
+  border-radius: 6px;
+  color: #31433d;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.date-nav-btn:hover {
+  border-color: #0f6f58;
+  color: #0f6f58;
+}
+
+.date-nav-btn.primary {
+  border-color: #0f6f58;
+  color: #fff;
+  background: #0f6f58;
+}
+
+.date-nav-btn.primary:hover {
+  background: #0c5a48;
+  color: #fff;
+}
+
 @media (max-width: 1040px) {
   .main-grid,
   .app-header {
